@@ -1,5 +1,3 @@
-Caso de uso 1: Cobertura periodística
-
 ### Descripción
 Organizar las actividades que un periodista tiene que realizar es indispensable para que pueda desempeñar su trabajo y cubrir los eventos de importancia para el público. En particular, este caso de uso hace referencia al acceso a los detalles de las reuniones o eventos a los que asisten las autoridades o miembros del equipo de gobierno de los Ayuntamientos, que están disponibles gracias a la las leyes y ordenanzas que promueven la transparencia, y que los periodistas necesitan tener a su alcance para realizar la cobertura periodística.
 
