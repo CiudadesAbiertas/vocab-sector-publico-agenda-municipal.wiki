@@ -8,8 +8,8 @@
 * [Preguntas de Competencia](https://github.com/CiudadesAbiertas/vocab-sector-publico-agenda-municipal/tree/master/requirements)
 ***
 ## Implementación
-* Modelo Conceptual
-* Ontología (OWL)
+* [Modelo Conceptual](https://github.com/CiudadesAbiertas/vocab-sector-publico-agenda-municipal/wiki/Modelo-Conceptual)
+* [Ontología (OWL)](https://github.com/CiudadesAbiertas/vocab-sector-publico-agenda-municipal/tree/master/ontology)
 
 ***
 ## Mantenimiento
