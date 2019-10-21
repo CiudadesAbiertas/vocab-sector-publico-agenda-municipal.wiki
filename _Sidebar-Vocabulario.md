@@ -5,8 +5,7 @@
 * [Historias de Usuario](https://github.com/CiudadesAbiertas/vocab-sector-publico-agenda-municipal/wiki/Historias-de-Usuario)
 
 #### Requisitos
-* Preguntas de Competencia
-
+* [Preguntas de Competencia](https://github.com/CiudadesAbiertas/vocab-sector-publico-agenda-municipal/tree/master/requirements)
 ***
 ## Implementación
 * Modelo Conceptual
