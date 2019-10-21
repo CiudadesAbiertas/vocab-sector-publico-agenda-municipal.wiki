@@ -17,3 +17,4 @@
 
 ***
 ## Glosario
+* [Glosario de Términos](https://github.com/CiudadesAbiertas/vocab-sector-publico-agenda-municipal/tree/master/glossary)
